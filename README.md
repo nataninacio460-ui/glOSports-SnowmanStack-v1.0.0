@@ -26,7 +26,7 @@ No engine or library was compiled by this project. The AArch64 LÖVE 0.9.2 runti
 | Item | Value |
 |---|---|
 | Device | GA36-MB (Cortex-A7, Mali-400, 512 MB RAM) |
-| OS | goodluckOS (modified EmuELEC 4.7 base) |
+| OS | goodluckOS 
 | ABI | armhf (hard-float), glibc 2.38 or newer |
 | Provided by the console | SDL2, FreeType, zlib, libstdc++, glibc, GPU and audio drivers |
 | Bundled | LÖVE, LuaJIT, OpenAL Soft, mpg123, libmodplug, libogg, libvorbis, libtheora |
