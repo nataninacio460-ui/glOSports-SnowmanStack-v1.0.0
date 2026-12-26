@@ -80,8 +80,7 @@ No GA36-MB captures yet. They will be added to [`screenshots/`](screenshots/).
 | [FreeType](https://freetype.org/) | FreeType Project | Fonts (from the console) | FTL or GPL-2 |
 | [zlib](https://zlib.net/) | Jean-loup Gailly, Mark Adler | Compression (from the console) | zlib |
 | [GCC runtime](https://gcc.gnu.org/) / [glibc](https://www.gnu.org/software/libc/) | GNU Project | System libraries (from the console) | GPL with runtime exception / LGPL |
-| [Debian](https://snapshot.debian.org/) | Debian maintainers | Source of the armhf binaries | Per package |
-| goodluckOS, on [EmuELEC](https://github.com/EmuELEC/EmuELEC) | Their authors | Target system | Per component |
+| [Debian](https://snapshot.debian.org/) | Debian maintainers | Source of the armhf binaries | Per package 
 | Friday Night Funkin GA36-MB package | This adapter | Runtime, launcher and pad script reused | Per component |
 | [Claude](https://claude.ai/) | Anthropic | AI help with code, docs and the icon | — |
 | [Python](https://www.python.org/) / [Pillow](https://python-pillow.org/) | PSF / Pillow team | Drawing the icon | PSF / MIT-CMU |
