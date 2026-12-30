@@ -86,7 +86,7 @@ No GA36-MB captures yet. They will be added to [`screenshots/`](screenshots/).
 | [Python](https://www.python.org/) / [Pillow](https://python-pillow.org/) | PSF / Pillow team | Drawing the icon | PSF / MIT-CMU |
 | DejaVu Sans Bold | DejaVu Fonts team | Lettering in the icon | DejaVu (Bitstream Vera based) |
 
-**ARMv7 adaptation:** `[YOUR NAME OR GITHUB HANDLE]`
+**ARMv7 adaptation:** `nataninacio460-ui`
 
 The game's own art, sound and fonts stay with its author and are not included.
 
